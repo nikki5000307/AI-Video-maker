@@ -22,22 +22,23 @@ export const plansData = [
   {
     id: "starter",
     name: "Starter",
-    price: "$499",
+    price: "$10",
     desc: "Best for early-stage startups.",
-    credits: "One-time",
+    credits: "28",
+
     features: [
-      "Project discovery & planning",
-      "UI/UX design",
-      "Basic website development",
-      "1 revision round",
+      "25 credits per month",
+      "Standard Quality",
+      "No watermark",
+      "Slower generation speed",
       "Email support",
     ],
   },
   {
     id: "pro",
     name: "Growth",
-    price: "$1,499",
-    desc: "Growing teams and businesses.",
+    price: "$29",
+    desc: "",
     credits: "Monthly",
     features: [
       "Everything in Starter",
@@ -66,35 +67,35 @@ export const plansData = [
 
 export const faqData = [
   {
-    question: "What services does your agency provide?",
+    question: "how does the AI generation work?",
     answer:
-      "We offer end-to-end digital services including brand strategy, UI/UX design, web and app development and growth-focused marketing solutions.",
+      "We leverage state-of-the-art generative models trained on a vast dataset of images and videos. Our platform optimizes the generation process to deliver high-quality content in seconds, tailored to your brand and goals.",
   },
   {
-    question: "Do you work with startups or only large companies?",
+    question: "Do I own the generated images?",
     answer:
-      "We work with startups, growing businesses and established brands. Our process is flexible and tailored to match your goals and scale.",
+      "Yes - you retain full commercial rights to all content generated through our platform. We believe in empowering creators and businesses to use their content freely without restrictions.",
   },
   {
-    question: "How long does a typical project take?",
+    question: "can I cancel anytime?",
     answer:
-      "Project timelines vary by scope, but most projects take between 2–6 weeks. We provide a clear timeline after the discovery phase.",
+      "Yes, you can cancel from your dashboard.You will retain access through the end of your billing periods.",
   },
   {
-    question: "Do you offer ongoing support after launch?",
+    question: "What input formats do you support?",
     answer:
-      "Yes. We offer maintenance, optimization and growth support packages to ensure your product continues to perform and evolve.",
+      "We accept JPG, PNG, and WEBP. Outputs are high-resolution PNGs and MP4s optimized for web and social media.",
   },
 ];
 
 export const footerLinks = [
   {
-    title: "Company",
+    title: "Quick Links",
     links: [
       { name: "Home", url: "#" },
-      { name: "Services", url: "#" },
-      { name: "Work", url: "#" },
-      { name: "Contact", url: "#" },
+      { name: "Features", url: "#" },
+      { name: "pricing", url: "#" },
+      { name: "FAQ", url: "#" },
     ],
   },
   {
