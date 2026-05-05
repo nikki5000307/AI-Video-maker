@@ -9,7 +9,7 @@ import Generator from "./pages/Generator";
 import Plans from "./pages/Plans";
 import Community from "./pages/Community";
 import Loading from "./pages/Loading";
-import Result from "./pages/result";
+import Result from "./pages/Result";
 import MyGnenerations from "./pages/MyGnenerations";
 
 function App() {
@@ -26,7 +26,7 @@ function App() {
         <Route path="/community" element={<Community />} />
         <Route path="/loading" element={<Loading />} />
         <Route path="/result/:projectId" element={<Result />} />
-        <Home />
+    
       </Routes>
 
       <Footer />
